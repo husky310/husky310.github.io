@@ -2,6 +2,8 @@
 
 一个无需构建工具的静态学术主页，设计参考了 [Yunsong Zhou 的主页](https://zhouyunsong.github.io/) 的清晰结构：左侧个人简介与导航，右侧关于、新闻、论文、研究经历、教育和联系方式。
 
+**在线地址：** <https://husky310.github.io/>
+
 ![Homepage preview](docs/preview-desktop.png)
 
 ## 目录
@@ -65,7 +67,7 @@ python -m http.server 8000
 - `Open X-Tactile` 的本地 PDF 是匿名审稿版，没有作者名单，目前写作 “Haiqi Shen and collaborators”。如果作者署名需要调整，改该条目的 `.paper__authors` 即可。
 - 审稿中的匿名 PDF 没有复制到 `assets/papers/`，也没有公开链接，这是有意处理。`assets/papers/` 只保留已录用论文的 PDF。
 - 侧栏现在是 `HS` 字母头像。如果有合适的照片，把 `<span class="avatar" ...>...</span>` 替换为 `<img class="avatar" src="assets/images/profile.jpg" alt="Portrait of Haiqi Shen">`，并在 CSS 中给 `.avatar` 加上 `object-fit: cover;` 即可。
-- 社交分享图 `assets/images/og-card.png` 已生成。发布后如果希望 Open Graph 预览使用绝对地址，可把 `index.html` 中 `og:image` 的值改为完整 URL，例如 `https://你的域名/assets/images/og-card.png`。
+- 社交分享图 `assets/images/og-card.png` 已生成，`index.html` 中的 Open Graph / Twitter 图片地址已经配置为 `https://husky310.github.io/assets/images/og-card.png`。
 - `assets/files/Haiqi_Shen_CV.pdf` 是当前版本的 CV；更新 CV 时直接覆盖这个文件即可。
 
 ## 设计说明
