@@ -18,6 +18,8 @@ academic-website/
 │   ├── files/Haiqi_Shen_CV.pdf # CV 下载
 │   └── papers/                 # 可公开下载的 PDF（1 篇）
 ├── docs/preview-desktop.png    # README 预览图
+├── robots.txt                  # 允许搜索引擎抓取
+├── sitemap.xml                 # 站点地图
 ├── .nojekyll                   # GitHub Pages 直接发布静态文件
 └── README.md
 ```
