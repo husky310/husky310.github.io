@@ -70,6 +70,7 @@ python -m http.server 8000
 - 审稿中的匿名 PDF 没有复制到 `assets/papers/`，也没有公开链接，这是有意处理。`assets/papers/` 只保留已录用论文的 PDF。
 - 侧栏现在是 `HS` 字母头像。如果有合适的照片，把 `<span class="avatar" ...>...</span>` 替换为 `<img class="avatar" src="assets/images/profile.jpg" alt="Portrait of Haiqi Shen">`，并在 CSS 中给 `.avatar` 加上 `object-fit: cover;` 即可。
 - 社交分享图 `assets/images/og-card.png` 已生成，`index.html` 中的 Open Graph / Twitter 图片地址已经配置为 `https://husky310.github.io/assets/images/og-card.png`。
+- `bcf3c56db0a14c01bce8ce54f36384a4.txt` 是 IndexNow 验证文件，用于向 Bing 提交网址，保留即可。
 - `assets/files/Haiqi_Shen_CV.pdf` 是当前版本的 CV；更新 CV 时直接覆盖这个文件即可。
 
 ## 设计说明
